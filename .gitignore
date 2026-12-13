@@ -11,3 +11,10 @@ cache/
 *.sql.gz
 backup_*.sql
 restore_arsip_log_bahasa_2025_2026.sql
+
+work/secrets/*
+!work/secrets/README.md
+!work/secrets/*.example
+.env.*
+!.env.example
+*.sql
